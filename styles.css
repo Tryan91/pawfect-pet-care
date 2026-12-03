@@ -1,0 +1,50 @@
+body {
+  background-color: #f8f9fa;
+}
+
+#myCarousel .carousel-item {
+    height: 100px;
+}
+
+#myCarousel .carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card-img-top {
+    height: 400px;
+    object-fit: cover;
+    width: 100%;
+    display:block;
+}
+p{
+    font-size: 1.5rem;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  height: 80%; /* Leaves the bottom 20% open for the video's play/mute bar */
+  top: 10%;
+}
+.carousel-item img,
+.carousel-item video {
+  height: 350px;
+  object-fit: cover;
+}
+.adventure-carousel .carousel-item video,
+.adventure-carousel .carousel-item img {
+  height: 600px;
+  margin: 4px 0;
+  padding: 2px;
+  object-fit: cover;
+}
+.index-carousel .carousel-item img {
+  height: 620px;
+}
+nav a:visited {
+  color: green;
+}
+
+nav a:hover {
+  color: red;
+}

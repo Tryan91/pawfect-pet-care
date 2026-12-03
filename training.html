@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+
+
+</head>
+
+<body>
+  <nav class="navbar sticky-top bg-body-tertiary">
+    <div class="container-fluid justify-content-center">
+      <a class="navbar-brand" href="index.html">Home</a>
+      <a class="navbar-brand" href="services.html">Services</a>
+      <a class="navbar-brand" href="gallery.html">Galleries</a>
+      <a class="navbar-brand" href="forms.html">Apply</a>
+    </div>
+  </nav>
+  <div class="container text-center mt-4">
+    <h1>Training</h1>
+    <img src="imgs/index-photo/chance-yr-1.jpg" alt="Pets-co" height="500" width="500">
+  </div>
+  <div class="container">
+    <section>
+      <h2 class="text-center">About our Programs</h2>
+      <p><strong>
+          Our facility offers a few training programs for your animals the most popular is our obedience training. Below are some videos
+          I've taken, if you have any other questions on pricee, times or what's included in the program please <strong class="align-text">call or email us</strong>.
+        </strong></p>
+    </section>
+  </div>
+  <div class="accordion" id="trainingAccordion">
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="obedienceHeading">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+          data-bs-target="#obedienceCollapse" aria-expanded="false" aria-controls="obedienceCollapse">
+          Obedience Training
+        </button>
+      </h2>
+      <div id="obedienceCollapse" class="accordion-collapse collapse"
+        data-bs-parent="#trainingAccordion">
+        <div class="accordion-body">
+          <video src="videos/training/obdediance/obedience-training.mp4" class="object-fit-cover" controls>
+            Dog Obedience
+          </video>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="agilityHeading">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+          data-bs-target="#agilityCollapse" aria-expanded="false" aria-controls="agilityCollapse">
+          Agility Training
+        </button>
+      </h2>
+      <div id="agilityCollapse" class="accordion-collapse collapse"
+        data-bs-parent="#trainingAccordion">
+        <div class="accordion-body">
+          <video src="videos/training/agility%20training/agility-training.mp4" class="object-fit-cover" controls>
+            Dog Agility Training
+          </video>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="swimmingHeading">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+          data-bs-target="#swimmingCollapse" aria-expanded="false" aria-controls="swimmingCollapse">
+          Swimming
+        </button>
+      </h2>
+      <div id="swimmingCollapse" class="accordion-collapse collapse"
+        data-bs-parent="#trainingAccordion">
+        <div class="accordion-body">
+          <video src="videos/training/swimming-endurance/swimming-training.mp4" class="object-fit-cover" controls>
+            Dog Swimming
+          </video>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="width: 18rem;">
+    <footer class="card mt-5 mx-auto p-3 text-center" style="max-width: 24rem;">
+      <h3>Contact Info</h3>
+      <p><strong>If there are any questions please contact 111-111-1111 or email me at 1234567@pichu.co</strong>
+      </p>
+    </footer>
+  </div>
+</body>
+
+</html>
